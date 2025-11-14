@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Feedback Form</title>
+    <style>
+        /* Gaya CSS Sederhana agar mirip dengan gambar */
+        body {
+            font-family: serif; /* Menggunakan font serif agar lebih mirip */
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        h1 {
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style-type: disc; /* Titik hitam standar */
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        input[type="text"], input[type="email"], input[type="password"] {
+            border: 1px solid #000;
+            padding: 3px;
+            width: 150px;
+            margin-left: 5px;
+        }
+        textarea {
+            border: 1px solid #000;
+            width: 100%;
+            height: 70px;
+            margin-top: 5px;
+            box-sizing: border-box; /* Agar padding/border tidak menambah lebar */
+        }
+        .emotion-list, .satisfaction-list {
+            list-style-type: none;
+            padding-left: 0;
+            margin-top: 5px;
+        }
+        .emotion-list li, .satisfaction-list li {
+            margin-bottom: 3px;
+        }
+        .submit-container {
+            list-style-type: none;
+            padding-left: 0;
+            margin-top: 20px;
+        }
+        .submit-container li {
+            margin-top: 15px; /* Memberi jarak dari elemen sebelumnya */
+        }
+        input[type="submit"] {
+            padding: 5px 15px;
+            border: 1px solid #000;
+            background-color: #f0f0f0; /* Latar belakang abu-abu muda */
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My feedback form</h1>
+
+    <form action="#" method="POST">
+        <ul>
+            <li>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </li>
+            <li>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </li>
+            <li>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </li>
+        </ul>
+
+        <p>• Please check all the emotions that apply to you:</p>
+        <ul class="emotion-list">
+            <li>
+                <input type="checkbox" id="angry" name="emotion" value="angry" checked>
+                <label for="angry">Angry</label>
+            </li>
+            <li>
+                <input type="checkbox" id="sad" name="emotion" value="sad">
+                <label for="sad">Sad</label>
+            </li>
+            <li>
+                <input type="checkbox" id="happy" name="emotion" value="happy">
+                <label for="happy">Happy</label>
+            </li>
+            <li>
+                <input type="checkbox" id="ambivalent" name="emotion" value="ambivalent">
+                <label for="ambivalent">Ambivalent</label>
+            </li>
+        </ul>
+
+        <p>• How satisfied were you with our service?</p>
+        <ul class="satisfaction-list">
+            <li>
+                <input type="radio" id="verysatisfied" name="satisfaction" value="verysatisfied" checked>
+                <label for="verysatisfied">Very satisfied</label>
+            </li>
+            <li>
+                <input type="radio" id="satisfied" name="satisfaction" value="satisfied">
+                <label for="satisfied">Satisfied</label>
+            </li>
+            <li>
+                <input type="radio" id="didntcare" name="satisfaction" value="didntcare">
+                <label for="didntcare">Didn't care</label>
+            </li>
+            <li>
+                <input type="radio" id="dissatisfied" name="satisfaction" value="dissatisfied">
+                <label for="dissatisfied">Dissatisfied</label>
+            </li>
+            <li>
+                <input type="radio" id="verydissatisfied" name="satisfaction" value="verydissatisfied">
+                <label for="verydissatisfied">Very dissatisfied</label>
+            </li>
+        </ul>
+
+        <p>• Further comments:</p>
+        <textarea id="comments" name="comments"></textarea>
+
+        <ul>
+            <li>
+                <label for="bio-photo">Bio photo:</label>
+                <input type="file" id="bio-photo" name="bio-photo" style="border: none; width: auto; margin-left: 0;">
+            </li>
+            <li>
+                <label for="location">Location visited:</label>
+                <select id="location" name="location">
+                    <option>Select location</option>
+                    <option value="loc1">Location 1</option>
+                    <option value="loc2">Location 2</option>
+                    <option value="loc3">Location 3</option>
+                </select>
+            </li>
+        </ul>
+
+        <ul class="submit-container">
+            <li>
+                <input type="submit" value="submit">
+            </li>
+        </ul>
+    </form>
+
+</body>
+</html>
